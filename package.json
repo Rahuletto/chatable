@@ -23,6 +23,7 @@
     "typescript": "5.1.6"
   },
   "overrides": {
-    "cross-spawn": "7.1.1"
+    "cross-spawn": "7.1.1",
+    "picomatch": "2.3.2"
   }
 }

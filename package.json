@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "dependencies": {
     "@types/node": "20.5.1",
@@ -39,5 +42,9 @@
     "micromatch": "4.0.8",
     "postcss-selector-parser": "6.1.6",
     "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0"
   }
 }

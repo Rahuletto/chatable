@@ -34,6 +34,7 @@
     "picomatch": "2.3.2",
     "postcss": "$postcss",
     "source-map-js": "1.2.2",
-    "ajv": "6.15.0"
+    "ajv": "6.15.0",
+    "glob": "14.0.6"
   }
 }
